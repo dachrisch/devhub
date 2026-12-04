@@ -1,5 +1,14 @@
 # Changelog
 
+## [2.5.28](https://github.com/dachrisch/devhub/compare/v2.5.27...v2.5.28) (2026-12-04)
+
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-config-next to v16.5.0 ([#346](https://github.com/dachrisch/devhub/issues/346)) ([a4b3237](https://github.com/dachrisch/devhub/commit/a4b32372bbcd1b118f8c9cbf17f4e8c77c39fc10))
+* **deps:** update dependency next to v16.5.0 ([#347](https://github.com/dachrisch/devhub/issues/347)) ([6c88af9](https://github.com/dachrisch/devhub/commit/6c88af9b7a431438f4da6ceaa7a50753352d3a42))
+* **deps:** update dependency undici to v8.14.1 ([#349](https://github.com/dachrisch/devhub/issues/349)) ([3607c72](https://github.com/dachrisch/devhub/commit/3607c7283019b5f67295c17955bbb8bcad7d69de))
+
 ## [2.5.27](https://github.com/dachrisch/devhub/compare/v2.5.26...v2.5.27) (2026-11-28)
 
 
