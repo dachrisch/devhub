@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.5.29](https://github.com/dachrisch/devhub/compare/v2.5.28...v2.5.29) (2026-12-10)
+
+
+### Bug Fixes
+
+* **deps:** patch vulnerable transitive dependencies ([#353](https://github.com/dachrisch/devhub/issues/353)) ([cd47e2e](https://github.com/dachrisch/devhub/commit/cd47e2e57eecb3b139c4997b7733ec3af9534c5a))
+
 ## [2.5.28](https://github.com/dachrisch/devhub/compare/v2.5.27...v2.5.28) (2026-12-08)
 
 
