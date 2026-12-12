@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.5.30](https://github.com/dachrisch/devhub/compare/v2.5.29...v2.5.30) (2026-12-10)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @types/node to v26.6.12 ([#355](https://github.com/dachrisch/devhub/issues/355)) ([e427c5f](https://github.com/dachrisch/devhub/commit/e427c5f5bd85701a8e91c4b5d6d75d3ac371c493))
+
 ## [2.5.29](https://github.com/dachrisch/devhub/compare/v2.5.28...v2.5.29) (2026-12-10)
 
 
