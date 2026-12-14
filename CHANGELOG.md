@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.5.31](https://github.com/dachrisch/devhub/compare/v2.5.30...v2.5.31) (2026-12-14)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @types/react to v19.3.4 ([#357](https://github.com/dachrisch/devhub/issues/357)) ([b118b02](https://github.com/dachrisch/devhub/commit/b118b02764708e1a591c983b55e90d34c930651f))
+
 ## [2.5.30](https://github.com/dachrisch/devhub/compare/v2.5.29...v2.5.30) (2026-12-10)
 
 
