@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.5.34](https://github.com/dachrisch/devhub/compare/v2.5.33...v2.5.34) (2026-12-17)
+
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-config-next to v16.5.3 ([#362](https://github.com/dachrisch/devhub/issues/362)) ([3468e95](https://github.com/dachrisch/devhub/commit/3468e952c0cb82e0a7e95b0f8a8bb4087c8d7567))
+
 ## [2.5.33](https://github.com/dachrisch/devhub/compare/v2.5.32...v2.5.33) (2026-12-17)
 
 
