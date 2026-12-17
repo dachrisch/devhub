@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.5.33](https://github.com/dachrisch/devhub/compare/v2.5.32...v2.5.33) (2026-12-17)
+
+
+### Bug Fixes
+
+* **deps:** update dependency next to v16.5.3 ([#363](https://github.com/dachrisch/devhub/issues/363)) ([b30662a](https://github.com/dachrisch/devhub/commit/b30662a70df40830f99fd0f61b0e45c9a84e3d17))
+
 ## [2.5.32](https://github.com/dachrisch/devhub/compare/v2.5.31...v2.5.32) (2026-12-16)
 
 
