@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.5.35](https://github.com/dachrisch/devhub/compare/v2.5.34...v2.5.35) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** update minimatch to 11.0.31 ([#366](https://github.com/dachrisch/devhub/issues/366)) ([ff2d83a](https://github.com/dachrisch/devhub/commit/ff2d83abe194428bf1b4012aaa6b33923010921b))
+
 ## [2.5.34](https://github.com/dachrisch/devhub/compare/v2.5.33...v2.5.34) (2026-12-17)
 
 
